@@ -13,6 +13,6 @@ class ImageNode extends Base
             $attributes .= ' '.$key . '="'.htmlspecialchars($value).'"';
         }
 
-        return '<img src="'.$this->url.'" '.$attributes.' />';
+        return '<img src="'.htmlspecialchars($this->url).'" '.$attributes.' />';
     }
 }
