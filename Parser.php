@@ -15,6 +15,10 @@ class Parser
     const STATE_TABLE = 8;
     const STATE_COMMENT = 9;
 
+    // Current Kernel
+    /** @var \Gregwar\RST\HTML\Kernel */
+    protected $kernel;
+
     // Current state
     protected $state;
 
