@@ -391,7 +391,7 @@ class Parser
      */
     public function pushListLine($line, $flush = false)
     {
-        if (trim($line) !== '') {
+        if (trim((string) $line) !== '') {
             $infos = $this->parseListLine($line);
 
             if ($infos) {
