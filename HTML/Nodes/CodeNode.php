@@ -11,7 +11,8 @@ class CodeNode extends Base
         if ($this->raw) {
             return $this->value;
         } else {
-            return "<pre><code class=\"".htmlspecialchars($this->language)."\">".htmlspecialchars($this->value)."</code></pre>";
+            $attributes = $this->language ? " class=\"".htmlspecialchars((string) $this->language)."\"" : "";
+            return "<pre><code$attributes>".htmlspecialchars((string) $this->value)."</code></pre>";
         }
     }
 }
