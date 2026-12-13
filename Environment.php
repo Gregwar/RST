@@ -357,6 +357,10 @@ class Environment
      */
     public function getDepth()
     {
+        if (!$this->currentFileName) {
+            return 0;
+        }
+
         return count(explode('/', $this->currentFileName))-1;
     }
 
