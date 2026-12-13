@@ -367,7 +367,7 @@ class Environment
     protected function samePrefix($url)
     {
         $partsA = explode('/', $url);
-        $partsB = explode('/', $this->currentFileName);
+        $partsB = explode('/', (string) $this->currentFileName);
 
         $n = count($partsA);
         if ($n != count($partsB)) {
