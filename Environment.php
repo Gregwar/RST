@@ -385,6 +385,10 @@ class Environment
      */
     public function getDirName()
     {
+        if (!$this->currentFileName) {
+            return '';
+        }
+
         $dirname = dirname($this->currentFileName);
 
         if ($dirname == '.') {
